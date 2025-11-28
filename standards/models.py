@@ -1,6 +1,6 @@
 from django.db import models
 
-class Standard(models.Model):
+class Header(models.Model):
     title = models.CharField(max_length=200)
     explanation = models.TextField()
     rigor_level = models.CharField(max_length=50)
